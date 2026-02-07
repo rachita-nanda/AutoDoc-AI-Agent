@@ -1,0 +1,11 @@
+streamlit
+pdfplumber
+pytesseract
+pdf2image
+transformers
+fpdf
+python-docx
+python-pptx
+google-auth
+google-auth-oauthlib
+google-api-python-client
